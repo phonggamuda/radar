@@ -14,15 +14,15 @@
 ---
 
 ## 📊 THỐNG KÊ KHO DỮ LIỆU TÍCH LŨY
-- **Thời gian cập nhật:** `2026-11-28 04:27:23` (Phát hiện mới: **111** kho | Đang tăng sao: **434** kho).
-- **Tổng số kho mã nguồn tích lũy:** **5926 kho**.
+- **Thời gian cập nhật:** `2026-11-29 03:27:07` (Phát hiện mới: **103** kho | Đang tăng sao: **441** kho).
+- **Tổng số kho mã nguồn tích lũy:** **6029 kho**.
 
 | Hệ Sinh Thái AI | Độ Ưu Tiên | Số Lượng Repo | Ghi Chú |
 | :--- | :---: | :---: | :--- |
-| 🟢 **OpenAI / ChatGPT** | #1 | **472** | Game ChatGPT, Prompt Engineering, Plugin |
-| 🔵 **Google Gemini** | #2 | **1399** | Gemini Pro, Multimodal, SDK |
-| 🟠 **Anthropic Claude** | #3 | **200** | Claude Sonnet, Artifacts, MCP |
-| 🟣 **AI Khác & Tiện ích** | #4 / #5 | **3855** | Three.js 3D, Game HTML5, Sinh mã |
+| 🟢 **OpenAI / ChatGPT** | #1 | **480** | Game ChatGPT, Prompt Engineering, Plugin |
+| 🔵 **Google Gemini** | #2 | **1419** | Gemini Pro, Multimodal, SDK |
+| 🟠 **Anthropic Claude** | #3 | **201** | Claude Sonnet, Artifacts, MCP |
+| 🟣 **AI Khác & Tiện ích** | #4 / #5 | **3929** | Three.js 3D, Game HTML5, Sinh mã |
 
 ---
 
@@ -39,11 +39,11 @@
 ---
 
 ## 🔥 ĐIỂM TIN 5 KHO MỚI QUÉT GẦN NHẤT
-1. **[JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video)** (🟣 AI Khác | ⭐ 14.0k): Thiết kế ngược bất kỳ video nào, từng cảnh quay: được quay, do AI tạo hoặc mã hóa và cách làm lại video đó. Sự cố ở định dạng VIDEO.md mở. (Dự án rea video của JuneYaooo, phát triển bằng Python).
-2. **[f/prompts.chat](https://github.com/f/prompts.chat)** (🟢 OpenAI | ⭐ 178.7k): f.k.a. Lời nhắc ChatGPT tuyệt vời. Chia sẻ, khám phá và thu thập lời nhắc từ cộng đồng. Nguồn mở và miễn phí — tự lưu trữ cho tổ chức của bạn với sự riêng tư hoàn toàn. (Dự án prompts.chat của f, phát triển bằng HTML).
-3. **[liyupi/awesome-vibe-coding-websites](https://github.com/liyupi/awesome-vibe-coding-websites)** (🟢 OpenAI | ⭐ 374): Hơn 500 trang web gốc được xây dựng bởi các tác nhân mã hóa AI - Claude, GPT, Gemini, Grok, Kimi, GLM, DeepSeek. Bản trình diễn trực tiếp, lời nhắc sao chép-dán và DESIGN.md cho Mã Claude, Con trỏ và Codex. Mẫu website mã hóa Vibe, được cập nhật theo từng mẫu mới. (Dự án awesome vibe coding websites của liyupi, phát triển bằng Other).
-4. **[freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)** (🟢 OpenAI | ⭐ 36.2k): Nhắc dưới dạng Mã | Thư viện trường hợp và từ nhắc GPT Image 2 / 2.5, hơn 530 trường hợp, hơn 20 bộ mẫu cấp công nghiệp và Kỹ năng có thể tái sử dụng, khu vực so sánh từ nhắc 2.5 mới, với các từ nhắc và bản ghi tạo hoàn chỉnh, được cập nhật liên tục. (Dự án awesome gpt image 2 của freestylefly, phát triển bằng JavaScript).
-5. **[idjqhs/gemini-pro-engine](https://github.com/idjqhs/gemini-pro-engine)** (🔵 Gemini | ⭐ 91): Công cụ Gemini Pro: Điều phối LLM đa phương thức, Mã thông báo ngữ nghĩa, Tích hợp API. (Dự án gemini pro engine của idjqhs, phát triển bằng HTML).
+1. **[asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks)** (🟢 OpenAI | ⭐ 73.4k): Dự án 'system prompts leaks' (bởi asgeirtj) tập trung vào bộ sưu tập câu lệnh (prompts) chuyên dụng, chatbot tự động tích hợp nền tảng nhắn tin, truy xuất tri thức từ tài liệu (RAG) trên nền tảng OpenAI / ChatGPT, viết bằng Python. Nội dung gốc: Documented system prompts from Anthropic - Claude Fable 5.1, Opus 5.5, Claude Design, Claude Code. OpenAI - ChatGPT GPT-6-Astra, Codex. Google - Gemini 3.8 Flash, 3.1 Pro, Antigrav
+2. **[f/prompts.chat](https://github.com/f/prompts.chat)** (🟢 OpenAI | ⭐ 178.8k): f.k.a. Lời nhắc ChatGPT tuyệt vời. Chia sẻ, khám phá và thu thập lời nhắc từ cộng đồng. Nguồn mở và miễn phí — tự lưu trữ cho tổ chức của bạn với sự riêng tư hoàn toàn. (Dự án prompts.chat của f, phát triển bằng HTML).
+3. **[idjqhs/gemini-pro-engine](https://github.com/idjqhs/gemini-pro-engine)** (🔵 Gemini | ⭐ 214): Công cụ Gemini Pro: Điều phối LLM đa phương thức, Mã thông báo ngữ nghĩa, Tích hợp API. (Dự án gemini pro engine của idjqhs, phát triển bằng HTML).
+4. **[freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)** (🟢 OpenAI | ⭐ 36.3k): Nhắc dưới dạng Mã | Thư viện trường hợp và từ nhắc GPT Image 2 / 2.5, hơn 530 trường hợp, hơn 20 bộ mẫu cấp công nghiệp và Kỹ năng có thể tái sử dụng, khu vực so sánh từ nhắc 2.5 mới, với các từ nhắc và bản ghi tạo hoàn chỉnh, được cập nhật liên tục. (Dự án awesome gpt image 2 của freestylefly, phát triển bằng JavaScript).
+5. **[luoyangdekai/chatgpt-plus-pro-Recharge-China](https://github.com/luoyangdekai/chatgpt-plus-pro-Recharge-China)** (🟢 OpenAI | ⭐ 680): Dự án 'chatgpt plus pro Recharge China' (bởi luoyangdekai) tập trung vào hỗ trợ lập trình và sinh mã nguồn tự động, giao diện tương tác người dùng trực quan trên nền tảng OpenAI / ChatGPT, viết bằng Other. Nội dung gốc: 2026年10月 全网最简 |  ChatGPT/Codex 充值/代充指南 | Plus 135， Pro100 650， Pro 200 1140元，支付宝/微信支付，1分钟极速到账，官方订阅・账单可查 | 附 Grok/Gemini/Claude充值/代充                                                 
 
 ---
-👉 *Xem toàn bộ 5926 kho mã nguồn đầy đủ tại: [https://phonggamuda.github.io/radar/](https://phonggamuda.github.io/radar/)*
+👉 *Xem toàn bộ 6029 kho mã nguồn đầy đủ tại: [https://phonggamuda.github.io/radar/](https://phonggamuda.github.io/radar/)*
