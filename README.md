@@ -14,15 +14,15 @@
 ---
 
 ## 📊 THỐNG KÊ KHO DỮ LIỆU TÍCH LŨY
-- **Thời gian cập nhật:** `2026-12-03 21:58:15` (Phát hiện mới: **144** kho | Đang tăng sao: **464** kho).
-- **Tổng số kho mã nguồn tích lũy:** **6574 kho**.
+- **Thời gian cập nhật:** `2026-12-04 11:25:41` (Phát hiện mới: **134** kho | Đang tăng sao: **472** kho).
+- **Tổng số kho mã nguồn tích lũy:** **6708 kho**.
 
 | Hệ Sinh Thái AI | Độ Ưu Tiên | Số Lượng Repo | Ghi Chú |
 | :--- | :---: | :---: | :--- |
-| 🟢 **OpenAI / ChatGPT** | #1 | **514** | Game ChatGPT, Prompt Engineering, Plugin |
-| 🔵 **Google Gemini** | #2 | **1557** | Gemini Pro, Multimodal, SDK |
-| 🟠 **Anthropic Claude** | #3 | **220** | Claude Sonnet, Artifacts, MCP |
-| 🟣 **AI Khác & Tiện ích** | #4 / #5 | **4283** | Three.js 3D, Game HTML5, Sinh mã |
+| 🟢 **OpenAI / ChatGPT** | #1 | **523** | Game ChatGPT, Prompt Engineering, Plugin |
+| 🔵 **Google Gemini** | #2 | **1593** | Gemini Pro, Multimodal, SDK |
+| 🟠 **Anthropic Claude** | #3 | **222** | Claude Sonnet, Artifacts, MCP |
+| 🟣 **AI Khác & Tiện ích** | #4 / #5 | **4370** | Three.js 3D, Game HTML5, Sinh mã |
 
 ---
 
@@ -39,11 +39,11 @@
 ---
 
 ## 🔥 ĐIỂM TIN 5 KHO MỚI QUÉT GẦN NHẤT
-1. **[f/prompts.chat](https://github.com/f/prompts.chat)** (🟢 OpenAI | ⭐ 179.2k): f.k.a. Lời nhắc ChatGPT tuyệt vời. Chia sẻ, khám phá và thu thập lời nhắc từ cộng đồng. Nguồn mở và miễn phí — tự lưu trữ cho tổ chức của bạn với sự riêng tư hoàn toàn. (Dự án prompts.chat của f, phát triển bằng HTML).
-2. **[sandbox-quantum/switch](https://github.com/sandbox-quantum/switch)** (🟢 OpenAI | ⭐ 5.1k): Các đồng đội AI nguồn mở trong Slack, Teams, Discord, Telegram và Matter Extreme. Mang theo Claude Code, Codex, Gemini (AntiGravity), Cursor, GitHub Copilot hoặc đại lý của riêng bạn trên bất kỳ mô hình nào và kết nối chúng với GitHub, Jira, Notion, Linear, Google Workspace, v.v. Điều phối đa tác nhân tự lưu trữ với MCP. (Dự án switch của sandbox-quantum, phát triển bằng Python).
-3. **[google/three-live](https://github.com/google/three-live)** (🟣 AI Khác | ⭐ 552): Dự án 'three live' (bởi google) tập trung vào xử lý và khởi tạo hình ảnh bằng AI, đồ họa 3D tương tác trên trình duyệt (Three.js/WebGL), giao diện tương tác người dùng trực quan trên nền tảng AI Khác, viết bằng TypeScript. Nội dung gốc: AI-first Native 3D, CAD & spatial computing. Runtime and JIT compiler for Android (Filament & Jetpack XR), iOS/visionOS (RealityKit), and WebGL2/WebXR.
-4. **[Draculabo/AntigravityManager](https://github.com/Draculabo/AntigravityManager)** (🟢 OpenAI | ⭐ 2.6k): Trình quản lý lực hấp dẫn là một ứng dụng dành cho máy tính để bàn để quản lý các tài khoản Google được khách hàng AntiGravity sử dụng (bao gồm Classic, AntiGravity IDE và agy CLI). Xem hạn ngạch mô hình trong thời gian thực, chuyển đổi tài khoản khách hàng một cách liền mạch và kết nối các công cụ mã hóa AI như Claude Code, Codex và OpenCode thông qua cổng API cục bộ hiệu suất cao. (Dự án AntigravityManager của Draculabo, phát triển bằng TypeScript).
+1. **[JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video)** (🟣 AI Khác | ⭐ 16.1k): Thiết kế ngược bất kỳ video nào, từng cảnh quay: được quay, do AI tạo hoặc mã hóa và cách làm lại video đó. Sự cố ở định dạng VIDEO.md mở. (Dự án rea video của JuneYaooo, phát triển bằng Python).
+2. **[f/prompts.chat](https://github.com/f/prompts.chat)** (🟢 OpenAI | ⭐ 179.2k): f.k.a. Lời nhắc ChatGPT tuyệt vời. Chia sẻ, khám phá và thu thập lời nhắc từ cộng đồng. Nguồn mở và miễn phí — tự lưu trữ cho tổ chức của bạn với sự riêng tư hoàn toàn. (Dự án prompts.chat của f, phát triển bằng HTML).
+3. **[zexadev/gemini-web2api-go](https://github.com/zexadev/gemini-web2api-go)** (🟢 OpenAI | ⭐ 1.2k): Trang web Gemini → Tương thích với OpenAI + API Gemini gốc, tự lưu trữ, không có khóa API. Gemini 4 Argon từ cookie tài khoản trả phí, strict_model (429 thay vì hạ cấp im lặng), nhóm cookie với tính năng tự động gia hạn, nhóm proxy, bảng quản trị, tạo hình ảnh và video, nhị phân Go đơn lẻ · Đảo ngược trang web Gemini sang tương thích OpenAI / API gốc Gemini, cookie tài khoản trả phí sử dụng trực tiếp 4 Argon. (Dự án gemini web2api go của zexadev, phát triển bằng Go).
+4. **[gee-fox/geefox](https://github.com/gee-fox/geefox)** (🟣 AI Khác | ⭐ 174): GeeFox - Trình thu thập thông tin trực quan không mã hóa do Tác nhân AI điều khiển, bạn có thể tạo/sửa chữa/lặp lại quy trình làm việc của trình thu thập thông tin trong một câu, phù hợp cho việc thu thập dữ liệu, thu thập dữ liệu trang web và kiểm tra tự động. / Một công cụ quét web trực quan, không cần mã, được hỗ trợ bởi tác nhân AI, tạo, sửa lỗi và lặp lại các quy trình quét bằng một lời nhắc ngôn ngữ tự nhiên duy nhất, được thiết kế để thu thập dữ liệu, quét web và kiểm tra tự động. (Dự án geefox của gee-fox, phát triển bằng Python).
 5. **[freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)** (🟢 OpenAI | ⭐ 36.4k): Nhắc dưới dạng Mã | Thư viện trường hợp và từ nhắc GPT Image 2 / 2.5, hơn 530 trường hợp, hơn 20 bộ mẫu cấp công nghiệp và Kỹ năng có thể tái sử dụng, khu vực so sánh từ nhắc 2.5 mới, với các từ nhắc và bản ghi tạo hoàn chỉnh, được cập nhật liên tục. (Dự án awesome gpt image 2 của freestylefly, phát triển bằng JavaScript).
 
 ---
-👉 *Xem toàn bộ 6574 kho mã nguồn đầy đủ tại: [https://phonggamuda.github.io/radar/](https://phonggamuda.github.io/radar/)*
+👉 *Xem toàn bộ 6708 kho mã nguồn đầy đủ tại: [https://phonggamuda.github.io/radar/](https://phonggamuda.github.io/radar/)*
