@@ -14,15 +14,15 @@
 ---
 
 ## 📊 THỐNG KÊ KHO DỮ LIỆU TÍCH LŨY
-- **Thời gian cập nhật:** `2026-12-04 11:25:41` (Phát hiện mới: **134** kho | Đang tăng sao: **472** kho).
-- **Tổng số kho mã nguồn tích lũy:** **6708 kho**.
+- **Thời gian cập nhật:** `2026-12-05 04:01:39` (Phát hiện mới: **123** kho | Đang tăng sao: **475** kho).
+- **Tổng số kho mã nguồn tích lũy:** **6831 kho**.
 
 | Hệ Sinh Thái AI | Độ Ưu Tiên | Số Lượng Repo | Ghi Chú |
 | :--- | :---: | :---: | :--- |
-| 🟢 **OpenAI / ChatGPT** | #1 | **523** | Game ChatGPT, Prompt Engineering, Plugin |
-| 🔵 **Google Gemini** | #2 | **1593** | Gemini Pro, Multimodal, SDK |
-| 🟠 **Anthropic Claude** | #3 | **222** | Claude Sonnet, Artifacts, MCP |
-| 🟣 **AI Khác & Tiện ích** | #4 / #5 | **4370** | Three.js 3D, Game HTML5, Sinh mã |
+| 🟢 **OpenAI / ChatGPT** | #1 | **537** | Game ChatGPT, Prompt Engineering, Plugin |
+| 🔵 **Google Gemini** | #2 | **1625** | Gemini Pro, Multimodal, SDK |
+| 🟠 **Anthropic Claude** | #3 | **223** | Claude Sonnet, Artifacts, MCP |
+| 🟣 **AI Khác & Tiện ích** | #4 / #5 | **4446** | Three.js 3D, Game HTML5, Sinh mã |
 
 ---
 
@@ -39,11 +39,11 @@
 ---
 
 ## 🔥 ĐIỂM TIN 5 KHO MỚI QUÉT GẦN NHẤT
-1. **[JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video)** (🟣 AI Khác | ⭐ 16.1k): Thiết kế ngược bất kỳ video nào, từng cảnh quay: được quay, do AI tạo hoặc mã hóa và cách làm lại video đó. Sự cố ở định dạng VIDEO.md mở. (Dự án rea video của JuneYaooo, phát triển bằng Python).
-2. **[f/prompts.chat](https://github.com/f/prompts.chat)** (🟢 OpenAI | ⭐ 179.2k): f.k.a. Lời nhắc ChatGPT tuyệt vời. Chia sẻ, khám phá và thu thập lời nhắc từ cộng đồng. Nguồn mở và miễn phí — tự lưu trữ cho tổ chức của bạn với sự riêng tư hoàn toàn. (Dự án prompts.chat của f, phát triển bằng HTML).
-3. **[zexadev/gemini-web2api-go](https://github.com/zexadev/gemini-web2api-go)** (🟢 OpenAI | ⭐ 1.2k): Trang web Gemini → Tương thích với OpenAI + API Gemini gốc, tự lưu trữ, không có khóa API. Gemini 4 Argon từ cookie tài khoản trả phí, strict_model (429 thay vì hạ cấp im lặng), nhóm cookie với tính năng tự động gia hạn, nhóm proxy, bảng quản trị, tạo hình ảnh và video, nhị phân Go đơn lẻ · Đảo ngược trang web Gemini sang tương thích OpenAI / API gốc Gemini, cookie tài khoản trả phí sử dụng trực tiếp 4 Argon. (Dự án gemini web2api go của zexadev, phát triển bằng Go).
-4. **[gee-fox/geefox](https://github.com/gee-fox/geefox)** (🟣 AI Khác | ⭐ 174): GeeFox - Trình thu thập thông tin trực quan không mã hóa do Tác nhân AI điều khiển, bạn có thể tạo/sửa chữa/lặp lại quy trình làm việc của trình thu thập thông tin trong một câu, phù hợp cho việc thu thập dữ liệu, thu thập dữ liệu trang web và kiểm tra tự động. / Một công cụ quét web trực quan, không cần mã, được hỗ trợ bởi tác nhân AI, tạo, sửa lỗi và lặp lại các quy trình quét bằng một lời nhắc ngôn ngữ tự nhiên duy nhất, được thiết kế để thu thập dữ liệu, quét web và kiểm tra tự động. (Dự án geefox của gee-fox, phát triển bằng Python).
-5. **[freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)** (🟢 OpenAI | ⭐ 36.4k): Nhắc dưới dạng Mã | Thư viện trường hợp và từ nhắc GPT Image 2 / 2.5, hơn 530 trường hợp, hơn 20 bộ mẫu cấp công nghiệp và Kỹ năng có thể tái sử dụng, khu vực so sánh từ nhắc 2.5 mới, với các từ nhắc và bản ghi tạo hoàn chỉnh, được cập nhật liên tục. (Dự án awesome gpt image 2 của freestylefly, phát triển bằng JavaScript).
+1. **[JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video)** (🟣 AI Khác | ⭐ 16.3k): Thiết kế ngược bất kỳ video nào, từng cảnh quay: được quay, do AI tạo hoặc mã hóa và cách làm lại video đó. Sự cố ở định dạng VIDEO.md mở. (Dự án rea video của JuneYaooo, phát triển bằng Python).
+2. **[nexu-io/opengame](https://github.com/nexu-io/opengame)** (🟣 AI Khác | ⭐ 5.5k): OpenGame — Siêu đại lý trò chơi đầu tiên. Biến tác nhân mã hóa cục bộ của bạn thành một studio trò chơi AI Unreal Engine / Unity & full-stack mã nguồn mở. (Dự án opengame của nexu-io, phát triển bằng TypeScript).
+3. **[f/prompts.chat](https://github.com/f/prompts.chat)** (🟢 OpenAI | ⭐ 179.3k): f.k.a. Lời nhắc ChatGPT tuyệt vời. Chia sẻ, khám phá và thu thập lời nhắc từ cộng đồng. Nguồn mở và miễn phí — tự lưu trữ cho tổ chức của bạn với sự riêng tư hoàn toàn. (Dự án prompts.chat của f, phát triển bằng HTML).
+4. **[3641397194-wq/gpt6-Astra](https://github.com/3641397194-wq/gpt6-Astra)** (🔵 Gemini | ⭐ 2.6k): Bàn làm việc phá vỡ áo giáp cà phê lạnh · Đề xuất lõi GPT-6.2 Astra / Sol · Chuyển trả phí chính thức và tùy chỉnh nguồn đóng · 16 cổng cài đặt được đồng bộ hóa GLM 5.4 / Claude Fable 5.2 / Gemini 4 / Kimi K3.1 Pro / MiniMax M3.1 Flash / OpenCode · Hỗ trợ Win / macOS / Linux / Android. (Dự án gpt6 Astra của 3641397194-wq, phát triển bằng JavaScript).
+5. **[atzski/ibox](https://github.com/atzski/ibox)** (🟣 AI Khác | ⭐ 101): Trò chơi của bạn, hãy trở lại kệ. Thư viện trò chơi Windows dành cho các trò chơi trên PC và bảng điều khiển, với các trường hợp trò chơi 3D thực, hỗ trợ bộ điều khiển và thiết lập trình mô phỏng chỉ bằng một cú nhấp chuột. (Dự án ibox của atzski, phát triển bằng TypeScript).
 
 ---
-👉 *Xem toàn bộ 6708 kho mã nguồn đầy đủ tại: [https://phonggamuda.github.io/radar/](https://phonggamuda.github.io/radar/)*
+👉 *Xem toàn bộ 6831 kho mã nguồn đầy đủ tại: [https://phonggamuda.github.io/radar/](https://phonggamuda.github.io/radar/)*
