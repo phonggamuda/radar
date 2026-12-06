@@ -14,15 +14,15 @@
 ---
 
 ## 📊 THỐNG KÊ KHO DỮ LIỆU TÍCH LŨY
-- **Thời gian cập nhật:** `2026-12-05 04:01:39` (Phát hiện mới: **123** kho | Đang tăng sao: **475** kho).
-- **Tổng số kho mã nguồn tích lũy:** **6831 kho**.
+- **Thời gian cập nhật:** `2026-12-06 03:40:52` (Phát hiện mới: **112** kho | Đang tăng sao: **478** kho).
+- **Tổng số kho mã nguồn tích lũy:** **6943 kho**.
 
 | Hệ Sinh Thái AI | Độ Ưu Tiên | Số Lượng Repo | Ghi Chú |
 | :--- | :---: | :---: | :--- |
-| 🟢 **OpenAI / ChatGPT** | #1 | **537** | Game ChatGPT, Prompt Engineering, Plugin |
-| 🔵 **Google Gemini** | #2 | **1625** | Gemini Pro, Multimodal, SDK |
-| 🟠 **Anthropic Claude** | #3 | **223** | Claude Sonnet, Artifacts, MCP |
-| 🟣 **AI Khác & Tiện ích** | #4 / #5 | **4446** | Three.js 3D, Game HTML5, Sinh mã |
+| 🟢 **OpenAI / ChatGPT** | #1 | **546** | Game ChatGPT, Prompt Engineering, Plugin |
+| 🔵 **Google Gemini** | #2 | **1652** | Gemini Pro, Multimodal, SDK |
+| 🟠 **Anthropic Claude** | #3 | **225** | Claude Sonnet, Artifacts, MCP |
+| 🟣 **AI Khác & Tiện ích** | #4 / #5 | **4520** | Three.js 3D, Game HTML5, Sinh mã |
 
 ---
 
@@ -39,11 +39,11 @@
 ---
 
 ## 🔥 ĐIỂM TIN 5 KHO MỚI QUÉT GẦN NHẤT
-1. **[JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video)** (🟣 AI Khác | ⭐ 16.3k): Thiết kế ngược bất kỳ video nào, từng cảnh quay: được quay, do AI tạo hoặc mã hóa và cách làm lại video đó. Sự cố ở định dạng VIDEO.md mở. (Dự án rea video của JuneYaooo, phát triển bằng Python).
-2. **[nexu-io/opengame](https://github.com/nexu-io/opengame)** (🟣 AI Khác | ⭐ 5.5k): OpenGame — Siêu đại lý trò chơi đầu tiên. Biến tác nhân mã hóa cục bộ của bạn thành một studio trò chơi AI Unreal Engine / Unity & full-stack mã nguồn mở. (Dự án opengame của nexu-io, phát triển bằng TypeScript).
-3. **[f/prompts.chat](https://github.com/f/prompts.chat)** (🟢 OpenAI | ⭐ 179.3k): f.k.a. Lời nhắc ChatGPT tuyệt vời. Chia sẻ, khám phá và thu thập lời nhắc từ cộng đồng. Nguồn mở và miễn phí — tự lưu trữ cho tổ chức của bạn với sự riêng tư hoàn toàn. (Dự án prompts.chat của f, phát triển bằng HTML).
-4. **[3641397194-wq/gpt6-Astra](https://github.com/3641397194-wq/gpt6-Astra)** (🔵 Gemini | ⭐ 2.6k): Bàn làm việc phá vỡ áo giáp cà phê lạnh · Đề xuất lõi GPT-6.2 Astra / Sol · Chuyển trả phí chính thức và tùy chỉnh nguồn đóng · 16 cổng cài đặt được đồng bộ hóa GLM 5.4 / Claude Fable 5.2 / Gemini 4 / Kimi K3.1 Pro / MiniMax M3.1 Flash / OpenCode · Hỗ trợ Win / macOS / Linux / Android. (Dự án gpt6 Astra của 3641397194-wq, phát triển bằng JavaScript).
-5. **[atzski/ibox](https://github.com/atzski/ibox)** (🟣 AI Khác | ⭐ 101): Trò chơi của bạn, hãy trở lại kệ. Thư viện trò chơi Windows dành cho các trò chơi trên PC và bảng điều khiển, với các trường hợp trò chơi 3D thực, hỗ trợ bộ điều khiển và thiết lập trình mô phỏng chỉ bằng một cú nhấp chuột. (Dự án ibox của atzski, phát triển bằng TypeScript).
+1. **[f/prompts.chat](https://github.com/f/prompts.chat)** (🟢 OpenAI | ⭐ 179.3k): f.k.a. Lời nhắc ChatGPT tuyệt vời. Chia sẻ, khám phá và thu thập lời nhắc từ cộng đồng. Nguồn mở và miễn phí — tự lưu trữ cho tổ chức của bạn với sự riêng tư hoàn toàn. (Dự án prompts.chat của f, phát triển bằng HTML).
+2. **[nirholas/three.ws](https://github.com/nirholas/three.ws)** (🟣 AI Khác | ⭐ 289): Dự án 'three.ws' (bởi nirholas) tập trung vào tác nhân AI tự hành (AI Agent) xử lý đa tác vụ, giao thức kết nối ngữ cảnh mô hình (MCP Server), đồ họa 3D tương tác trên trình duyệt (Three.js/WebGL) trên nền tảng AI Khác, viết bằng JavaScript. Nội dung gốc: Open-source platform for 3D AI agents. Turn text or a photo into a rigged, animated GLB avatar, give it an LLM brain, memory and a wallet, and embed it anywhere with one web compon
+3. **[freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)** (🟢 OpenAI | ⭐ 36.4k): Nhắc dưới dạng Mã | Thư viện trường hợp và từ nhắc GPT Image 2 / 2.5, hơn 530 trường hợp, hơn 20 bộ mẫu cấp công nghiệp và Kỹ năng có thể tái sử dụng, khu vực so sánh từ nhắc 2.5 mới, với các từ nhắc và bản ghi tạo hoàn chỉnh, được cập nhật liên tục. (Dự án awesome gpt image 2 của freestylefly, phát triển bằng JavaScript).
+4. **[ModelEngine-Group/nexent](https://github.com/ModelEngine-Group/nexent)** (🟣 AI Khác | ⭐ 6.3k): Nexent là nền tảng không mã để tự động tạo các tác nhân AI cấp sản xuất bằng cách sử dụng các nguyên tắc Kỹ thuật khai thác — các công cụ, kỹ năng, bộ nhớ và điều phối hợp nhất với các ràng buộc, vòng phản hồi và mặt phẳng điều khiển tích hợp sẵn. (Dự án nexent của ModelEngine-Group, phát triển bằng Python).
+5. **[dongyubin/Awesome-AI-Images-Prompts](https://github.com/dongyubin/Awesome-AI-Images-Prompts)** (🟣 AI Khác | ⭐ 310): Bộ sưu tập tuyển chọn các câu lệnh prompt tối ưu hóa cho nhiều mô hình tạo ảnh AI phổ biến như Midjourney, FLUX, ChatGPT-4o, Gemini và Ideogram.
 
 ---
-👉 *Xem toàn bộ 6831 kho mã nguồn đầy đủ tại: [https://phonggamuda.github.io/radar/](https://phonggamuda.github.io/radar/)*
+👉 *Xem toàn bộ 6943 kho mã nguồn đầy đủ tại: [https://phonggamuda.github.io/radar/](https://phonggamuda.github.io/radar/)*
