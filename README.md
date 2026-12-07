@@ -14,15 +14,15 @@
 ---
 
 ## 📊 THỐNG KÊ KHO DỮ LIỆU TÍCH LŨY
-- **Thời gian cập nhật:** `2026-12-06 03:40:52` (Phát hiện mới: **112** kho | Đang tăng sao: **478** kho).
-- **Tổng số kho mã nguồn tích lũy:** **6943 kho**.
+- **Thời gian cập nhật:** `2026-12-07 03:56:14` (Phát hiện mới: **108** kho | Đang tăng sao: **483** kho).
+- **Tổng số kho mã nguồn tích lũy:** **7051 kho**.
 
 | Hệ Sinh Thái AI | Độ Ưu Tiên | Số Lượng Repo | Ghi Chú |
 | :--- | :---: | :---: | :--- |
-| 🟢 **OpenAI / ChatGPT** | #1 | **546** | Game ChatGPT, Prompt Engineering, Plugin |
-| 🔵 **Google Gemini** | #2 | **1652** | Gemini Pro, Multimodal, SDK |
-| 🟠 **Anthropic Claude** | #3 | **225** | Claude Sonnet, Artifacts, MCP |
-| 🟣 **AI Khác & Tiện ích** | #4 / #5 | **4520** | Three.js 3D, Game HTML5, Sinh mã |
+| 🟢 **OpenAI / ChatGPT** | #1 | **556** | Game ChatGPT, Prompt Engineering, Plugin |
+| 🔵 **Google Gemini** | #2 | **1677** | Gemini Pro, Multimodal, SDK |
+| 🟠 **Anthropic Claude** | #3 | **228** | Claude Sonnet, Artifacts, MCP |
+| 🟣 **AI Khác & Tiện ích** | #4 / #5 | **4590** | Three.js 3D, Game HTML5, Sinh mã |
 
 ---
 
@@ -39,11 +39,11 @@
 ---
 
 ## 🔥 ĐIỂM TIN 5 KHO MỚI QUÉT GẦN NHẤT
-1. **[f/prompts.chat](https://github.com/f/prompts.chat)** (🟢 OpenAI | ⭐ 179.3k): f.k.a. Lời nhắc ChatGPT tuyệt vời. Chia sẻ, khám phá và thu thập lời nhắc từ cộng đồng. Nguồn mở và miễn phí — tự lưu trữ cho tổ chức của bạn với sự riêng tư hoàn toàn. (Dự án prompts.chat của f, phát triển bằng HTML).
-2. **[nirholas/three.ws](https://github.com/nirholas/three.ws)** (🟣 AI Khác | ⭐ 289): Dự án 'three.ws' (bởi nirholas) tập trung vào tác nhân AI tự hành (AI Agent) xử lý đa tác vụ, giao thức kết nối ngữ cảnh mô hình (MCP Server), đồ họa 3D tương tác trên trình duyệt (Three.js/WebGL) trên nền tảng AI Khác, viết bằng JavaScript. Nội dung gốc: Open-source platform for 3D AI agents. Turn text or a photo into a rigged, animated GLB avatar, give it an LLM brain, memory and a wallet, and embed it anywhere with one web compon
-3. **[freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)** (🟢 OpenAI | ⭐ 36.4k): Nhắc dưới dạng Mã | Thư viện trường hợp và từ nhắc GPT Image 2 / 2.5, hơn 530 trường hợp, hơn 20 bộ mẫu cấp công nghiệp và Kỹ năng có thể tái sử dụng, khu vực so sánh từ nhắc 2.5 mới, với các từ nhắc và bản ghi tạo hoàn chỉnh, được cập nhật liên tục. (Dự án awesome gpt image 2 của freestylefly, phát triển bằng JavaScript).
-4. **[ModelEngine-Group/nexent](https://github.com/ModelEngine-Group/nexent)** (🟣 AI Khác | ⭐ 6.3k): Nexent là nền tảng không mã để tự động tạo các tác nhân AI cấp sản xuất bằng cách sử dụng các nguyên tắc Kỹ thuật khai thác — các công cụ, kỹ năng, bộ nhớ và điều phối hợp nhất với các ràng buộc, vòng phản hồi và mặt phẳng điều khiển tích hợp sẵn. (Dự án nexent của ModelEngine-Group, phát triển bằng Python).
-5. **[dongyubin/Awesome-AI-Images-Prompts](https://github.com/dongyubin/Awesome-AI-Images-Prompts)** (🟣 AI Khác | ⭐ 310): Bộ sưu tập tuyển chọn các câu lệnh prompt tối ưu hóa cho nhiều mô hình tạo ảnh AI phổ biến như Midjourney, FLUX, ChatGPT-4o, Gemini và Ideogram.
+1. **[nexu-io/opengame](https://github.com/nexu-io/opengame)** (🟣 AI Khác | ⭐ 5.9k): OpenGame — Siêu đại lý trò chơi đầu tiên. Biến tác nhân mã hóa cục bộ của bạn thành một studio trò chơi AI Unreal Engine / Unity & full-stack mã nguồn mở. (Dự án opengame của nexu-io, phát triển bằng TypeScript).
+2. **[Aaryan1524/Visualize](https://github.com/Aaryan1524/Visualize)** (🟣 AI Khác | ⭐ 1.2k): Kỹ năng Đặc vụ biến yêu cầu một dòng thành lời giải thích trực quan từng bước: một hình ảnh được kiểm tra dựa trên mô hình đang chạy, giọng nói giải thích yêu cầu đó và người đọc dự đoán và thực hành. (Dự án Visualize của Aaryan1524, phát triển bằng TypeScript).
+3. **[invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI)** (🟣 AI Khác | ⭐ 29.3k): Invoke là công cụ sáng tạo hàng đầu dành cho các mô hình Khuếch tán ổn định, trao quyền cho các chuyên gia, nghệ sĩ và những người đam mê tạo ra và tạo ra phương tiện trực quan bằng cách sử dụng các công nghệ điều khiển AI mới nhất. Giải pháp này cung cấp WebUI hàng đầu trong ngành và đóng vai trò là nền tảng cho nhiều sản phẩm thương mại. (Dự án InvokeAI của invoke-ai, phát triển bằng TypeScript).
+4. **[f/prompts.chat](https://github.com/f/prompts.chat)** (🟢 OpenAI | ⭐ 179.4k): f.k.a. Lời nhắc ChatGPT tuyệt vời. Chia sẻ, khám phá và thu thập lời nhắc từ cộng đồng. Nguồn mở và miễn phí — tự lưu trữ cho tổ chức của bạn với sự riêng tư hoàn toàn. (Dự án prompts.chat của f, phát triển bằng HTML).
+5. **[loysger/Antigravity](https://github.com/loysger/Antigravity)** (🔵 Gemini | ⭐ 1.1k): Dự án 'Antigravity' (bởi loysger) tập trung vào ứng dụng thuộc chuyên mục GitHub: Google Gemini Pro trên nền tảng Google Gemini, viết bằng TypeScript. Nội dung gốc: Google Antigravity в России: запуск БЕЗ VPN на Windows, macOS и Linux. Обход ошибки 400 и блокировки аккаунта. Доступ к Claude 4.6 и Gemini 3.8 Flash High.
 
 ---
-👉 *Xem toàn bộ 6943 kho mã nguồn đầy đủ tại: [https://phonggamuda.github.io/radar/](https://phonggamuda.github.io/radar/)*
+👉 *Xem toàn bộ 7051 kho mã nguồn đầy đủ tại: [https://phonggamuda.github.io/radar/](https://phonggamuda.github.io/radar/)*
