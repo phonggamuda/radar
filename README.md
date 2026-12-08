@@ -14,15 +14,15 @@
 ---
 
 ## 📊 THỐNG KÊ KHO DỮ LIỆU TÍCH LŨY
-- **Thời gian cập nhật:** `2026-12-07 03:56:14` (Phát hiện mới: **108** kho | Đang tăng sao: **483** kho).
-- **Tổng số kho mã nguồn tích lũy:** **7051 kho**.
+- **Thời gian cập nhật:** `2026-12-08 08:00:18` (Phát hiện mới: **125** kho | Đang tăng sao: **494** kho).
+- **Tổng số kho mã nguồn tích lũy:** **7176 kho**.
 
 | Hệ Sinh Thái AI | Độ Ưu Tiên | Số Lượng Repo | Ghi Chú |
 | :--- | :---: | :---: | :--- |
-| 🟢 **OpenAI / ChatGPT** | #1 | **556** | Game ChatGPT, Prompt Engineering, Plugin |
-| 🔵 **Google Gemini** | #2 | **1677** | Gemini Pro, Multimodal, SDK |
-| 🟠 **Anthropic Claude** | #3 | **228** | Claude Sonnet, Artifacts, MCP |
-| 🟣 **AI Khác & Tiện ích** | #4 / #5 | **4590** | Three.js 3D, Game HTML5, Sinh mã |
+| 🟢 **OpenAI / ChatGPT** | #1 | **566** | Game ChatGPT, Prompt Engineering, Plugin |
+| 🔵 **Google Gemini** | #2 | **1707** | Gemini Pro, Multimodal, SDK |
+| 🟠 **Anthropic Claude** | #3 | **230** | Claude Sonnet, Artifacts, MCP |
+| 🟣 **AI Khác & Tiện ích** | #4 / #5 | **4673** | Three.js 3D, Game HTML5, Sinh mã |
 
 ---
 
@@ -39,11 +39,11 @@
 ---
 
 ## 🔥 ĐIỂM TIN 5 KHO MỚI QUÉT GẦN NHẤT
-1. **[nexu-io/opengame](https://github.com/nexu-io/opengame)** (🟣 AI Khác | ⭐ 5.9k): OpenGame — Siêu đại lý trò chơi đầu tiên. Biến tác nhân mã hóa cục bộ của bạn thành một studio trò chơi AI Unreal Engine / Unity & full-stack mã nguồn mở. (Dự án opengame của nexu-io, phát triển bằng TypeScript).
-2. **[Aaryan1524/Visualize](https://github.com/Aaryan1524/Visualize)** (🟣 AI Khác | ⭐ 1.2k): Kỹ năng Đặc vụ biến yêu cầu một dòng thành lời giải thích trực quan từng bước: một hình ảnh được kiểm tra dựa trên mô hình đang chạy, giọng nói giải thích yêu cầu đó và người đọc dự đoán và thực hành. (Dự án Visualize của Aaryan1524, phát triển bằng TypeScript).
-3. **[invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI)** (🟣 AI Khác | ⭐ 29.3k): Invoke là công cụ sáng tạo hàng đầu dành cho các mô hình Khuếch tán ổn định, trao quyền cho các chuyên gia, nghệ sĩ và những người đam mê tạo ra và tạo ra phương tiện trực quan bằng cách sử dụng các công nghệ điều khiển AI mới nhất. Giải pháp này cung cấp WebUI hàng đầu trong ngành và đóng vai trò là nền tảng cho nhiều sản phẩm thương mại. (Dự án InvokeAI của invoke-ai, phát triển bằng TypeScript).
-4. **[f/prompts.chat](https://github.com/f/prompts.chat)** (🟢 OpenAI | ⭐ 179.4k): f.k.a. Lời nhắc ChatGPT tuyệt vời. Chia sẻ, khám phá và thu thập lời nhắc từ cộng đồng. Nguồn mở và miễn phí — tự lưu trữ cho tổ chức của bạn với sự riêng tư hoàn toàn. (Dự án prompts.chat của f, phát triển bằng HTML).
-5. **[loysger/Antigravity](https://github.com/loysger/Antigravity)** (🔵 Gemini | ⭐ 1.1k): Dự án 'Antigravity' (bởi loysger) tập trung vào ứng dụng thuộc chuyên mục GitHub: Google Gemini Pro trên nền tảng Google Gemini, viết bằng TypeScript. Nội dung gốc: Google Antigravity в России: запуск БЕЗ VPN на Windows, macOS и Linux. Обход ошибки 400 и блокировки аккаунта. Доступ к Claude 4.6 и Gemini 3.8 Flash High.
+1. **[JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video)** (🟣 AI Khác | ⭐ 17.1k): Thiết kế ngược bất kỳ video nào, từng cảnh quay: được quay, do AI tạo hoặc mã hóa và cách làm lại video đó. Sự cố ở định dạng VIDEO.md mở. (Dự án rea video của JuneYaooo, phát triển bằng Python).
+2. **[nexu-io/opengame](https://github.com/nexu-io/opengame)** (🟣 AI Khác | ⭐ 6.1k): OpenGame — Siêu đại lý trò chơi đầu tiên. Biến tác nhân mã hóa cục bộ của bạn thành một studio trò chơi AI Unreal Engine / Unity & full-stack mã nguồn mở. (Dự án opengame của nexu-io, phát triển bằng TypeScript).
+3. **[f/prompts.chat](https://github.com/f/prompts.chat)** (🟢 OpenAI | ⭐ 179.5k): f.k.a. Lời nhắc ChatGPT tuyệt vời. Chia sẻ, khám phá và thu thập lời nhắc từ cộng đồng. Nguồn mở và miễn phí — tự lưu trữ cho tổ chức của bạn với sự riêng tư hoàn toàn. (Dự án prompts.chat của f, phát triển bằng HTML).
+4. **[sandbox-quantum/switch](https://github.com/sandbox-quantum/switch)** (🟢 OpenAI | ⭐ 5.2k): Các đồng đội AI nguồn mở trong Slack, Teams, Discord, Telegram và Matter Extreme. Mang theo Claude Code, Codex, Gemini (AntiGravity), Cursor, GitHub Copilot hoặc đại lý của riêng bạn trên bất kỳ mô hình nào và kết nối chúng với GitHub, Jira, Notion, Linear, Google Workspace, v.v. Điều phối đa tác nhân tự lưu trữ với MCP. (Dự án switch của sandbox-quantum, phát triển bằng Python).
+5. **[7wdn/7paws](https://github.com/7wdn/7paws)** (🟣 AI Khác | ⭐ 230): Mèo con để bàn 3D dành cho Windows và macOS: phản hồi với bàn phím và chuột chung, tương tác bằng cách gõ phím, đuổi theo con trỏ, duỗi chân, kêu gừ gừ khi chạm vào và ngủ khi không hoạt động. (Dự án 7paws của 7wdn, phát triển bằng Rust).
 
 ---
-👉 *Xem toàn bộ 7051 kho mã nguồn đầy đủ tại: [https://phonggamuda.github.io/radar/](https://phonggamuda.github.io/radar/)*
+👉 *Xem toàn bộ 7176 kho mã nguồn đầy đủ tại: [https://phonggamuda.github.io/radar/](https://phonggamuda.github.io/radar/)*
