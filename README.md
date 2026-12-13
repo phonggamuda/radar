@@ -14,15 +14,15 @@
 ---
 
 ## 📊 THỐNG KÊ KHO DỮ LIỆU TÍCH LŨY
-- **Thời gian cập nhật:** `2026-12-12 12:06:33` (Phát hiện mới: **123** kho | Đang tăng sao: **512** kho).
-- **Tổng số kho mã nguồn tích lũy:** **7695 kho**.
+- **Thời gian cập nhật:** `2026-12-13 09:55:50` (Phát hiện mới: **130** kho | Đang tăng sao: **518** kho).
+- **Tổng số kho mã nguồn tích lũy:** **7825 kho**.
 
 | Hệ Sinh Thái AI | Độ Ưu Tiên | Số Lượng Repo | Ghi Chú |
 | :--- | :---: | :---: | :--- |
-| 🟢 **OpenAI / ChatGPT** | #1 | **613** | Game ChatGPT, Prompt Engineering, Plugin |
-| 🔵 **Google Gemini** | #2 | **1839** | Gemini Pro, Multimodal, SDK |
-| 🟠 **Anthropic Claude** | #3 | **240** | Claude Sonnet, Artifacts, MCP |
-| 🟣 **AI Khác & Tiện ích** | #4 / #5 | **5003** | Three.js 3D, Game HTML5, Sinh mã |
+| 🟢 **OpenAI / ChatGPT** | #1 | **626** | Game ChatGPT, Prompt Engineering, Plugin |
+| 🔵 **Google Gemini** | #2 | **1871** | Gemini Pro, Multimodal, SDK |
+| 🟠 **Anthropic Claude** | #3 | **247** | Claude Sonnet, Artifacts, MCP |
+| 🟣 **AI Khác & Tiện ích** | #4 / #5 | **5081** | Three.js 3D, Game HTML5, Sinh mã |
 
 ---
 
@@ -39,11 +39,11 @@
 ---
 
 ## 🔥 ĐIỂM TIN 5 KHO MỚI QUÉT GẦN NHẤT
-1. **[f/prompts.chat](https://github.com/f/prompts.chat)** (🟢 OpenAI | ⭐ 179.9k): f.k.a. Lời nhắc ChatGPT tuyệt vời. Chia sẻ, khám phá và thu thập lời nhắc từ cộng đồng. Nguồn mở và miễn phí — tự lưu trữ cho tổ chức của bạn với sự riêng tư hoàn toàn. (Dự án prompts.chat của f, phát triển bằng HTML).
-2. **[AThevon/genjutsu](https://github.com/AThevon/genjutsu)** (🟠 Claude | ⭐ 986): Dự án 'genjutsu' (bởi AThevon) tập trung vào hỗ trợ lập trình và sinh mã nguồn tự động, giao diện tương tác người dùng trực quan trên nền tảng Anthropic Claude, viết bằng Python. Nội dung gốc: Creative coding skills for Claude Code, claude.ai and Cowork. Motion, micro-interactions and design systems across Web (GSAP, Motion, Three.js, CSS), Android (Jetpack Compose) and 
-3. **[freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)** (🟢 OpenAI | ⭐ 36.6k): Nhắc dưới dạng Mã | Thư viện trường hợp và từ nhắc GPT Image 2 / 2.5, hơn 530 trường hợp, hơn 20 bộ mẫu cấp công nghiệp và Kỹ năng có thể tái sử dụng, khu vực so sánh từ nhắc 2.5 mới, với các từ nhắc và bản ghi tạo hoàn chỉnh, được cập nhật liên tục. (Dự án awesome gpt image 2 của freestylefly, phát triển bằng JavaScript).
-4. **[sandbox-quantum/switch](https://github.com/sandbox-quantum/switch)** (🟢 OpenAI | ⭐ 5.3k): Các đồng đội AI nguồn mở trong Slack, Teams, Discord, Telegram và Matter Extreme. Mang theo Claude Code, Codex, Gemini (AntiGravity), Cursor, GitHub Copilot hoặc đại lý của riêng bạn trên bất kỳ mô hình nào và kết nối chúng với GitHub, Jira, Notion, Linear, Google Workspace, v.v. Điều phối đa tác nhân tự lưu trữ với MCP. (Dự án switch của sandbox-quantum, phát triển bằng Python).
+1. **[3641397194-wq/gpt6-Astra](https://github.com/3641397194-wq/gpt6-Astra)** (🔵 Gemini | ⭐ 2.8k): Bàn làm việc phá vỡ áo giáp cà phê lạnh · Đề xuất lõi GPT-6.2 Astra / Sol · Chuyển trả phí chính thức và tùy chỉnh nguồn đóng · 16 cổng cài đặt được đồng bộ hóa GLM 5.4 / Claude Fable 5.2 / Gemini 4 / Kimi K3.1 Pro / MiniMax M3.1 Flash / OpenCode · Hỗ trợ Win / macOS / Linux / Android. (Dự án gpt6 Astra của 3641397194-wq, phát triển bằng JavaScript).
+2. **[f/prompts.chat](https://github.com/f/prompts.chat)** (🟢 OpenAI | ⭐ 179.9k): f.k.a. Lời nhắc ChatGPT tuyệt vời. Chia sẻ, khám phá và thu thập lời nhắc từ cộng đồng. Nguồn mở và miễn phí — tự lưu trữ cho tổ chức của bạn với sự riêng tư hoàn toàn. (Dự án prompts.chat của f, phát triển bằng HTML).
+3. **[jaankdd6-rgb/bunny-hopping-mod](https://github.com/jaankdd6-rgb/bunny-hopping-mod)** (🟣 AI Khác | ⭐ 162): Bunny Hopping Mod: Chia sẻ vật lý cho mọi phễu. (Dự án bunny hopping mod của jaankdd6-rgb, phát triển bằng HTML).
+4. **[freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)** (🟢 OpenAI | ⭐ 36.6k): Nhắc dưới dạng Mã | Thư viện trường hợp và từ nhắc GPT Image 2 / 2.5, hơn 530 trường hợp, hơn 20 bộ mẫu cấp công nghiệp và Kỹ năng có thể tái sử dụng, khu vực so sánh từ nhắc 2.5 mới, với các từ nhắc và bản ghi tạo hoàn chỉnh, được cập nhật liên tục. (Dự án awesome gpt image 2 của freestylefly, phát triển bằng JavaScript).
 5. **[langgptai/awesome-claude-prompts](https://github.com/langgptai/awesome-claude-prompts)** (🟠 Claude | ⭐ 5.6k): Kho lưu trữ này bao gồm việc quản lý nhắc nhở Claude để sử dụng Claude tốt hơn. (Dự án awesome claude prompts của langgptai, phát triển bằng Other).
 
 ---
-👉 *Xem toàn bộ 7695 kho mã nguồn đầy đủ tại: [https://phonggamuda.github.io/radar/](https://phonggamuda.github.io/radar/)*
+👉 *Xem toàn bộ 7825 kho mã nguồn đầy đủ tại: [https://phonggamuda.github.io/radar/](https://phonggamuda.github.io/radar/)*
