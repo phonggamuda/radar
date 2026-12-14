@@ -14,15 +14,15 @@
 ---
 
 ## 📊 THỐNG KÊ KHO DỮ LIỆU TÍCH LŨY
-- **Thời gian cập nhật:** `2026-12-13 09:55:50` (Phát hiện mới: **130** kho | Đang tăng sao: **518** kho).
-- **Tổng số kho mã nguồn tích lũy:** **7825 kho**.
+- **Thời gian cập nhật:** `2026-12-14 10:24:34` (Phát hiện mới: **127** kho | Đang tăng sao: **526** kho).
+- **Tổng số kho mã nguồn tích lũy:** **7952 kho**.
 
 | Hệ Sinh Thái AI | Độ Ưu Tiên | Số Lượng Repo | Ghi Chú |
 | :--- | :---: | :---: | :--- |
-| 🟢 **OpenAI / ChatGPT** | #1 | **626** | Game ChatGPT, Prompt Engineering, Plugin |
-| 🔵 **Google Gemini** | #2 | **1871** | Gemini Pro, Multimodal, SDK |
-| 🟠 **Anthropic Claude** | #3 | **247** | Claude Sonnet, Artifacts, MCP |
-| 🟣 **AI Khác & Tiện ích** | #4 / #5 | **5081** | Three.js 3D, Game HTML5, Sinh mã |
+| 🟢 **OpenAI / ChatGPT** | #1 | **635** | Game ChatGPT, Prompt Engineering, Plugin |
+| 🔵 **Google Gemini** | #2 | **1900** | Gemini Pro, Multimodal, SDK |
+| 🟠 **Anthropic Claude** | #3 | **249** | Claude Sonnet, Artifacts, MCP |
+| 🟣 **AI Khác & Tiện ích** | #4 / #5 | **5168** | Three.js 3D, Game HTML5, Sinh mã |
 
 ---
 
@@ -39,11 +39,11 @@
 ---
 
 ## 🔥 ĐIỂM TIN 5 KHO MỚI QUÉT GẦN NHẤT
-1. **[3641397194-wq/gpt6-Astra](https://github.com/3641397194-wq/gpt6-Astra)** (🔵 Gemini | ⭐ 2.8k): Bàn làm việc phá vỡ áo giáp cà phê lạnh · Đề xuất lõi GPT-6.2 Astra / Sol · Chuyển trả phí chính thức và tùy chỉnh nguồn đóng · 16 cổng cài đặt được đồng bộ hóa GLM 5.4 / Claude Fable 5.2 / Gemini 4 / Kimi K3.1 Pro / MiniMax M3.1 Flash / OpenCode · Hỗ trợ Win / macOS / Linux / Android. (Dự án gpt6 Astra của 3641397194-wq, phát triển bằng JavaScript).
-2. **[f/prompts.chat](https://github.com/f/prompts.chat)** (🟢 OpenAI | ⭐ 179.9k): f.k.a. Lời nhắc ChatGPT tuyệt vời. Chia sẻ, khám phá và thu thập lời nhắc từ cộng đồng. Nguồn mở và miễn phí — tự lưu trữ cho tổ chức của bạn với sự riêng tư hoàn toàn. (Dự án prompts.chat của f, phát triển bằng HTML).
-3. **[jaankdd6-rgb/bunny-hopping-mod](https://github.com/jaankdd6-rgb/bunny-hopping-mod)** (🟣 AI Khác | ⭐ 162): Bunny Hopping Mod: Chia sẻ vật lý cho mọi phễu. (Dự án bunny hopping mod của jaankdd6-rgb, phát triển bằng HTML).
-4. **[freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)** (🟢 OpenAI | ⭐ 36.6k): Nhắc dưới dạng Mã | Thư viện trường hợp và từ nhắc GPT Image 2 / 2.5, hơn 530 trường hợp, hơn 20 bộ mẫu cấp công nghiệp và Kỹ năng có thể tái sử dụng, khu vực so sánh từ nhắc 2.5 mới, với các từ nhắc và bản ghi tạo hoàn chỉnh, được cập nhật liên tục. (Dự án awesome gpt image 2 của freestylefly, phát triển bằng JavaScript).
-5. **[langgptai/awesome-claude-prompts](https://github.com/langgptai/awesome-claude-prompts)** (🟠 Claude | ⭐ 5.6k): Kho lưu trữ này bao gồm việc quản lý nhắc nhở Claude để sử dụng Claude tốt hơn. (Dự án awesome claude prompts của langgptai, phát triển bằng Other).
+1. **[nexu-io/opengame](https://github.com/nexu-io/opengame)** (🟣 AI Khác | ⭐ 6.9k): OpenGame — Siêu đại lý trò chơi đầu tiên. Biến tác nhân mã hóa cục bộ của bạn thành một studio trò chơi AI Unreal Engine / Unity & full-stack mã nguồn mở. (Dự án opengame của nexu-io, phát triển bằng TypeScript).
+2. **[f/prompts.chat](https://github.com/f/prompts.chat)** (🟢 OpenAI | ⭐ 180.0k): f.k.a. Lời nhắc ChatGPT tuyệt vời. Chia sẻ, khám phá và thu thập lời nhắc từ cộng đồng. Nguồn mở và miễn phí — tự lưu trữ cho tổ chức của bạn với sự riêng tư hoàn toàn. (Dự án prompts.chat của f, phát triển bằng HTML).
+3. **[kiselas/every-frame-is-code](https://github.com/kiselas/every-frame-is-code)** (🟢 OpenAI | ⭐ 128): Mỗi khung hình đều là mã: Kỹ năng tác nhân dành cho Claude Code, Codex và ChatGPT giúp tạo đồ họa chuyển động, cảnh 3D và trò chơi bằng HTML/JS và hiển thị chúng thành MP4 theo từng khung hình. Canvas 2D, WebGL, Three.js, GLSL, Web Audio. (Dự án every frame is code của kiselas, phát triển bằng JavaScript).
+4. **[erkamyaman/rea-games](https://github.com/erkamyaman/rea-games)** (🟣 AI Khác | ⭐ 835): Thiết kế ngược bất kỳ trò chơi nào, xây dựng lại nó trong bất kỳ công cụ nào (web, Rust, Godot) và chứng minh việc xây dựng lại hoạt động giống nhau, từng khung hình. Thông số hành vi ở định dạng GAME.md mở. (Dự án rea games của erkamyaman, phát triển bằng JavaScript).
+5. **[freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)** (🟢 OpenAI | ⭐ 36.7k): Nhắc dưới dạng Mã | Thư viện trường hợp và từ nhắc GPT Image 2 / 2.5, hơn 530 trường hợp, hơn 20 bộ mẫu cấp công nghiệp và Kỹ năng có thể tái sử dụng, khu vực so sánh từ nhắc 2.5 mới, với các từ nhắc và bản ghi tạo hoàn chỉnh, được cập nhật liên tục. (Dự án awesome gpt image 2 của freestylefly, phát triển bằng JavaScript).
 
 ---
-👉 *Xem toàn bộ 7825 kho mã nguồn đầy đủ tại: [https://phonggamuda.github.io/radar/](https://phonggamuda.github.io/radar/)*
+👉 *Xem toàn bộ 7952 kho mã nguồn đầy đủ tại: [https://phonggamuda.github.io/radar/](https://phonggamuda.github.io/radar/)*
