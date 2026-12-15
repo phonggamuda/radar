@@ -14,15 +14,15 @@
 ---
 
 ## 📊 THỐNG KÊ KHO DỮ LIỆU TÍCH LŨY
-- **Thời gian cập nhật:** `2026-12-14 10:24:34` (Phát hiện mới: **127** kho | Đang tăng sao: **526** kho).
-- **Tổng số kho mã nguồn tích lũy:** **7952 kho**.
+- **Thời gian cập nhật:** `2026-12-15 16:23:35` (Phát hiện mới: **131** kho | Đang tăng sao: **528** kho).
+- **Tổng số kho mã nguồn tích lũy:** **8083 kho**.
 
 | Hệ Sinh Thái AI | Độ Ưu Tiên | Số Lượng Repo | Ghi Chú |
 | :--- | :---: | :---: | :--- |
-| 🟢 **OpenAI / ChatGPT** | #1 | **635** | Game ChatGPT, Prompt Engineering, Plugin |
-| 🔵 **Google Gemini** | #2 | **1900** | Gemini Pro, Multimodal, SDK |
-| 🟠 **Anthropic Claude** | #3 | **249** | Claude Sonnet, Artifacts, MCP |
-| 🟣 **AI Khác & Tiện ích** | #4 / #5 | **5168** | Three.js 3D, Game HTML5, Sinh mã |
+| 🟢 **OpenAI / ChatGPT** | #1 | **647** | Game ChatGPT, Prompt Engineering, Plugin |
+| 🔵 **Google Gemini** | #2 | **1933** | Gemini Pro, Multimodal, SDK |
+| 🟠 **Anthropic Claude** | #3 | **252** | Claude Sonnet, Artifacts, MCP |
+| 🟣 **AI Khác & Tiện ích** | #4 / #5 | **5251** | Three.js 3D, Game HTML5, Sinh mã |
 
 ---
 
@@ -39,11 +39,11 @@
 ---
 
 ## 🔥 ĐIỂM TIN 5 KHO MỚI QUÉT GẦN NHẤT
-1. **[nexu-io/opengame](https://github.com/nexu-io/opengame)** (🟣 AI Khác | ⭐ 6.9k): OpenGame — Siêu đại lý trò chơi đầu tiên. Biến tác nhân mã hóa cục bộ của bạn thành một studio trò chơi AI Unreal Engine / Unity & full-stack mã nguồn mở. (Dự án opengame của nexu-io, phát triển bằng TypeScript).
-2. **[f/prompts.chat](https://github.com/f/prompts.chat)** (🟢 OpenAI | ⭐ 180.0k): f.k.a. Lời nhắc ChatGPT tuyệt vời. Chia sẻ, khám phá và thu thập lời nhắc từ cộng đồng. Nguồn mở và miễn phí — tự lưu trữ cho tổ chức của bạn với sự riêng tư hoàn toàn. (Dự án prompts.chat của f, phát triển bằng HTML).
-3. **[kiselas/every-frame-is-code](https://github.com/kiselas/every-frame-is-code)** (🟢 OpenAI | ⭐ 128): Mỗi khung hình đều là mã: Kỹ năng tác nhân dành cho Claude Code, Codex và ChatGPT giúp tạo đồ họa chuyển động, cảnh 3D và trò chơi bằng HTML/JS và hiển thị chúng thành MP4 theo từng khung hình. Canvas 2D, WebGL, Three.js, GLSL, Web Audio. (Dự án every frame is code của kiselas, phát triển bằng JavaScript).
-4. **[erkamyaman/rea-games](https://github.com/erkamyaman/rea-games)** (🟣 AI Khác | ⭐ 835): Thiết kế ngược bất kỳ trò chơi nào, xây dựng lại nó trong bất kỳ công cụ nào (web, Rust, Godot) và chứng minh việc xây dựng lại hoạt động giống nhau, từng khung hình. Thông số hành vi ở định dạng GAME.md mở. (Dự án rea games của erkamyaman, phát triển bằng JavaScript).
+1. **[JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video)** (🟣 AI Khác | ⭐ 19.3k): Thiết kế ngược bất kỳ video nào, từng cảnh quay: được quay, do AI tạo hoặc mã hóa và cách làm lại video đó. Sự cố ở định dạng VIDEO.md mở. (Dự án rea video của JuneYaooo, phát triển bằng Python).
+2. **[f/prompts.chat](https://github.com/f/prompts.chat)** (🟢 OpenAI | ⭐ 180.1k): f.k.a. Lời nhắc ChatGPT tuyệt vời. Chia sẻ, khám phá và thu thập lời nhắc từ cộng đồng. Nguồn mở và miễn phí — tự lưu trữ cho tổ chức của bạn với sự riêng tư hoàn toàn. (Dự án prompts.chat của f, phát triển bằng HTML).
+3. **[kiselas/every-frame-is-code](https://github.com/kiselas/every-frame-is-code)** (🟢 OpenAI | ⭐ 132): Mỗi khung hình đều là mã: Kỹ năng tác nhân dành cho Claude Code, Codex và ChatGPT giúp tạo đồ họa chuyển động, cảnh 3D và trò chơi bằng HTML/JS và hiển thị chúng thành MP4 theo từng khung hình. Canvas 2D, WebGL, Three.js, GLSL, Web Audio. (Dự án every frame is code của kiselas, phát triển bằng JavaScript).
+4. **[google/langextract](https://github.com/google/langextract)** (🔵 Gemini | ⭐ 39.7k): Dự án 'langextract' (bởi google) tập trung vào ứng dụng thuộc chuyên mục GitHub: Google Gemini Pro trên nền tảng Google Gemini, viết bằng Python. Nội dung gốc: A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.
 5. **[freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)** (🟢 OpenAI | ⭐ 36.7k): Nhắc dưới dạng Mã | Thư viện trường hợp và từ nhắc GPT Image 2 / 2.5, hơn 530 trường hợp, hơn 20 bộ mẫu cấp công nghiệp và Kỹ năng có thể tái sử dụng, khu vực so sánh từ nhắc 2.5 mới, với các từ nhắc và bản ghi tạo hoàn chỉnh, được cập nhật liên tục. (Dự án awesome gpt image 2 của freestylefly, phát triển bằng JavaScript).
 
 ---
-👉 *Xem toàn bộ 7952 kho mã nguồn đầy đủ tại: [https://phonggamuda.github.io/radar/](https://phonggamuda.github.io/radar/)*
+👉 *Xem toàn bộ 8083 kho mã nguồn đầy đủ tại: [https://phonggamuda.github.io/radar/](https://phonggamuda.github.io/radar/)*
