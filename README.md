@@ -14,15 +14,15 @@
 ---
 
 ## 📊 THỐNG KÊ KHO DỮ LIỆU TÍCH LŨY
-- **Thời gian cập nhật:** `2026-12-17 02:58:34` (Phát hiện mới: **101** kho | Đang tăng sao: **536** kho).
-- **Tổng số kho mã nguồn tích lũy:** **8313 kho**.
+- **Thời gian cập nhật:** `2026-12-18 01:55:01` (Phát hiện mới: **108** kho | Đang tăng sao: **539** kho).
+- **Tổng số kho mã nguồn tích lũy:** **8421 kho**.
 
 | Hệ Sinh Thái AI | Độ Ưu Tiên | Số Lượng Repo | Ghi Chú |
 | :--- | :---: | :---: | :--- |
-| 🟢 **OpenAI / ChatGPT** | #1 | **669** | Game ChatGPT, Prompt Engineering, Plugin |
-| 🔵 **Google Gemini** | #2 | **1981** | Gemini Pro, Multimodal, SDK |
-| 🟠 **Anthropic Claude** | #3 | **259** | Claude Sonnet, Artifacts, MCP |
-| 🟣 **AI Khác & Tiện ích** | #4 / #5 | **5404** | Three.js 3D, Game HTML5, Sinh mã |
+| 🟢 **OpenAI / ChatGPT** | #1 | **673** | Game ChatGPT, Prompt Engineering, Plugin |
+| 🔵 **Google Gemini** | #2 | **2003** | Gemini Pro, Multimodal, SDK |
+| 🟠 **Anthropic Claude** | #3 | **264** | Claude Sonnet, Artifacts, MCP |
+| 🟣 **AI Khác & Tiện ích** | #4 / #5 | **5481** | Three.js 3D, Game HTML5, Sinh mã |
 
 ---
 
@@ -39,11 +39,11 @@
 ---
 
 ## 🔥 ĐIỂM TIN 5 KHO MỚI QUÉT GẦN NHẤT
-1. **[JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video)** (🟣 AI Khác | ⭐ 19.7k): Thiết kế ngược bất kỳ video nào, từng cảnh quay: được quay, do AI tạo hoặc mã hóa và cách làm lại video đó. Sự cố ở định dạng VIDEO.md mở. (Dự án rea video của JuneYaooo, phát triển bằng Python).
-2. **[nexu-io/opengame](https://github.com/nexu-io/opengame)** (🟣 AI Khác | ⭐ 7.1k): OpenGame — Siêu đại lý trò chơi đầu tiên. Biến tác nhân mã hóa cục bộ của bạn thành một studio trò chơi AI Unreal Engine / Unity & full-stack mã nguồn mở. (Dự án opengame của nexu-io, phát triển bằng TypeScript).
-3. **[f/prompts.chat](https://github.com/f/prompts.chat)** (🟢 OpenAI | ⭐ 180.2k): f.k.a. Lời nhắc ChatGPT tuyệt vời. Chia sẻ, khám phá và thu thập lời nhắc từ cộng đồng. Nguồn mở và miễn phí — tự lưu trữ cho tổ chức của bạn với sự riêng tư hoàn toàn. (Dự án prompts.chat của f, phát triển bằng HTML).
-4. **[invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI)** (🟣 AI Khác | ⭐ 29.4k): Invoke là công cụ sáng tạo hàng đầu dành cho các mô hình Khuếch tán ổn định, trao quyền cho các chuyên gia, nghệ sĩ và những người đam mê tạo ra và tạo ra phương tiện trực quan bằng cách sử dụng các công nghệ điều khiển AI mới nhất. Giải pháp này cung cấp WebUI hàng đầu trong ngành và đóng vai trò là nền tảng cho nhiều sản phẩm thương mại. (Dự án InvokeAI của invoke-ai, phát triển bằng TypeScript).
+1. **[meshy-dev/ThreeRT](https://github.com/meshy-dev/ThreeRT)** (🟣 AI Khác | ⭐ 874): Ba.js được dò tia phần cứng: công cụ theo dõi đường dẫn thời gian thực đằng sau API kiểu ba.js. Rust + wgpu engine, cảnh TypeScript và các gói trò chơi. (Dự án ThreeRT của meshy-dev, phát triển bằng Rust).
+2. **[f/prompts.chat](https://github.com/f/prompts.chat)** (🟢 OpenAI | ⭐ 180.2k): f.k.a. Lời nhắc ChatGPT tuyệt vời. Chia sẻ, khám phá và thu thập lời nhắc từ cộng đồng. Nguồn mở và miễn phí — tự lưu trữ cho tổ chức của bạn với sự riêng tư hoàn toàn. (Dự án prompts.chat của f, phát triển bằng HTML).
+3. **[3641397194-wq/gpt6-Astra](https://github.com/3641397194-wq/gpt6-Astra)** (🔵 Gemini | ⭐ 2.9k): Bàn làm việc phá vỡ áo giáp cà phê lạnh · Đề xuất lõi GPT-6.2 Astra / Sol · Chuyển trả phí chính thức và tùy chỉnh nguồn đóng · 16 cổng cài đặt được đồng bộ hóa GLM 5.4 / Claude Fable 5.2 / Gemini 4 / Kimi K3.1 Pro / MiniMax M3.1 Flash / OpenCode · Hỗ trợ Win / macOS / Linux / Android. (Dự án gpt6 Astra của 3641397194-wq, phát triển bằng JavaScript).
+4. **[biTQ-m/awesome-antigravity-plugins](https://github.com/biTQ-m/awesome-antigravity-plugins)** (🔵 Gemini | ⭐ 224): 🌟 Danh sách tuyển chọn gồm các plugin Google Anti Gravity tuyệt vời, UI Sidecars, HUD trên máy tính để bàn, dòng trạng thái CLI, gói MCP, tiện ích mở rộng Kỹ năng & Thị trường (tiếng Anh / 中文). (Dự án awesome antigravity plugins của biTQ-m, phát triển bằng Python).
 5. **[freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)** (🟢 OpenAI | ⭐ 36.7k): Nhắc dưới dạng Mã | Thư viện trường hợp và từ nhắc GPT Image 2 / 2.5, hơn 530 trường hợp, hơn 20 bộ mẫu cấp công nghiệp và Kỹ năng có thể tái sử dụng, khu vực so sánh từ nhắc 2.5 mới, với các từ nhắc và bản ghi tạo hoàn chỉnh, được cập nhật liên tục. (Dự án awesome gpt image 2 của freestylefly, phát triển bằng JavaScript).
 
 ---
-👉 *Xem toàn bộ 8313 kho mã nguồn đầy đủ tại: [https://phonggamuda.github.io/radar/](https://phonggamuda.github.io/radar/)*
+👉 *Xem toàn bộ 8421 kho mã nguồn đầy đủ tại: [https://phonggamuda.github.io/radar/](https://phonggamuda.github.io/radar/)*
