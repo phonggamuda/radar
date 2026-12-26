@@ -14,15 +14,15 @@
 ---
 
 ## 📊 THỐNG KÊ KHO DỮ LIỆU TÍCH LŨY
-- **Thời gian cập nhật:** `2026-12-25 02:54:44` (Phát hiện mới: **102** kho | Đang tăng sao: **567** kho).
-- **Tổng số kho mã nguồn tích lũy:** **9197 kho**.
+- **Thời gian cập nhật:** `2026-12-26 02:45:38` (Phát hiện mới: **102** kho | Đang tăng sao: **575** kho).
+- **Tổng số kho mã nguồn tích lũy:** **9299 kho**.
 
 | Hệ Sinh Thái AI | Độ Ưu Tiên | Số Lượng Repo | Ghi Chú |
 | :--- | :---: | :---: | :--- |
-| 🟢 **OpenAI / ChatGPT** | #1 | **745** | Game ChatGPT, Prompt Engineering, Plugin |
-| 🔵 **Google Gemini** | #2 | **2173** | Gemini Pro, Multimodal, SDK |
-| 🟠 **Anthropic Claude** | #3 | **281** | Claude Sonnet, Artifacts, MCP |
-| 🟣 **AI Khác & Tiện ích** | #4 / #5 | **5998** | Three.js 3D, Game HTML5, Sinh mã |
+| 🟢 **OpenAI / ChatGPT** | #1 | **758** | Game ChatGPT, Prompt Engineering, Plugin |
+| 🔵 **Google Gemini** | #2 | **2193** | Gemini Pro, Multimodal, SDK |
+| 🟠 **Anthropic Claude** | #3 | **283** | Claude Sonnet, Artifacts, MCP |
+| 🟣 **AI Khác & Tiện ích** | #4 / #5 | **6065** | Three.js 3D, Game HTML5, Sinh mã |
 
 ---
 
@@ -39,11 +39,11 @@
 ---
 
 ## 🔥 ĐIỂM TIN 5 KHO MỚI QUÉT GẦN NHẤT
-1. **[f/prompts.chat](https://github.com/f/prompts.chat)** (🟢 OpenAI | ⭐ 181.2k): f.k.a. Lời nhắc ChatGPT tuyệt vời. Chia sẻ, khám phá và thu thập lời nhắc từ cộng đồng. Nguồn mở và miễn phí — tự lưu trữ cho tổ chức của bạn với sự riêng tư hoàn toàn. (Dự án prompts.chat của f, phát triển bằng HTML).
-2. **[nexu-io/opengame](https://github.com/nexu-io/opengame)** (🟣 AI Khác | ⭐ 7.7k): OpenGame — Siêu đại lý trò chơi đầu tiên. Biến tác nhân mã hóa cục bộ của bạn thành một studio trò chơi AI Unreal Engine / Unity & full-stack mã nguồn mở. (Dự án opengame của nexu-io, phát triển bằng TypeScript).
-3. **[yuhaojie217/antigravity-community-kit](https://github.com/yuhaojie217/antigravity-community-kit)** (🔵 Gemini | ⭐ 126): Bộ tài liệu tham khảo plug-in và tối ưu hóa giao diện máy tính để bàn AntiTrọng lực của Google: ba bộ giao diện được tách biệt nghiêm ngặt (Chế độ kép sáng và tối mặc định của Google/Claude), khớp tiến độ vi mô công việc theo thời gian thực, bản địa hóa tăng dần đầy đủ, ngữ cảnh 512K và plug-in giám sát hạn ngạch chính thức (gemini-Pulse) và bộ tiêm app.asar không mất dữ liệu | Giao diện người dùng cộng đồng, i18n, bộ theo dõi hạn ngạch và đồng hành tiến trình trực tiếp cho AntiGravity. (Dự án antigravity community kit của yuhaojie217, phát triển bằng JavaScript).
-4. **[freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)** (🟢 OpenAI | ⭐ 36.9k): Nhắc dưới dạng Mã | Thư viện trường hợp và từ nhắc GPT Image 2 / 2.5, hơn 530 trường hợp, hơn 20 bộ mẫu cấp công nghiệp và Kỹ năng có thể tái sử dụng, khu vực so sánh từ nhắc 2.5 mới, với các từ nhắc và bản ghi tạo hoàn chỉnh, được cập nhật liên tục. (Dự án awesome gpt image 2 của freestylefly, phát triển bằng JavaScript).
-5. **[kiselas/every-frame-is-code](https://github.com/kiselas/every-frame-is-code)** (🟢 OpenAI | ⭐ 174): Mỗi khung hình đều là mã: Kỹ năng tác nhân dành cho Claude Code, Codex và ChatGPT giúp tạo đồ họa chuyển động, cảnh 3D và trò chơi bằng HTML/JS và hiển thị chúng thành MP4 theo từng khung hình. Canvas 2D, WebGL, Three.js, GLSL, Web Audio. (Dự án every frame is code của kiselas, phát triển bằng JavaScript).
+1. **[img2threejs/img2threejs](https://github.com/img2threejs/img2threejs)** (🟣 AI Khác | ⭐ 23.8k): Xây dựng lại đối tượng trong hình ảnh tham chiếu dưới dạng mô hình Three.js chỉ có mã, quy trình, kiểm soát chất lượng, sẵn sàng cho hoạt ảnh. Chuyển đổi hình ảnh thành 3D hiệu quả bằng mã thông báo. (Dự án img2threejs của img2threejs, phát triển bằng Python).
+2. **[harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)** (🟣 AI Khác | ⭐ 150.9k): Sử dụng các mô hình lớn AI và quy trình làm việc tự động để tạo video ngắn có độ phân giải cao dựa trên chủ đề hoặc từ khóa chỉ bằng một cú nhấp chuột. Tạo video ngắn HD từ một chủ đề hoặc từ khóa bằng quy trình làm việc AI tự động. (Dự án MoneyPrinterTurbo của harry0703, phát triển bằng Python).
+3. **[f/prompts.chat](https://github.com/f/prompts.chat)** (🟢 OpenAI | ⭐ 181.5k): f.k.a. Lời nhắc ChatGPT tuyệt vời. Chia sẻ, khám phá và thu thập lời nhắc từ cộng đồng. Nguồn mở và miễn phí — tự lưu trữ cho tổ chức của bạn với sự riêng tư hoàn toàn. (Dự án prompts.chat của f, phát triển bằng HTML).
+4. **[doorlessai/explainer-video](https://github.com/doorlessai/explainer-video)** (🟢 OpenAI | ⭐ 6.5k): Tái tạo phong cách hình ảnh của hơn 100 kênh hoạt hình và 3D lan truyền trên YouTube (Vox, Kurzgesagt, Fern, 3Blue1Brown, v.v.) bằng mã Three.js & Canvas thuần túy — chi phí video AI là 0 USD. Kỹ năng cho Mã Claude, Codex, Phản trọng lực & Con trỏ. (Dự án explainer video của doorlessai, phát triển bằng HTML).
+5. **[lintsinghua/DeepAudit](https://github.com/lintsinghua/DeepAudit)** (🔵 Gemini | ⭐ 7.5k): DeepAudit: Nhóm hacker AI của mọi người có thể phát hiện lỗ hổng trong tầm tay. Triển khai và vận hành bằng một cú nhấp chuột cho người mới bắt đầu, kiểm tra cộng tác tự động + xác minh PoC hộp cát tự động. Hỗ trợ triển khai riêng tư Ollama và tạo báo cáo chỉ bằng một cú nhấp chuột. Hỗ trợ trạm trung chuyển. ​Làm cho vấn đề bảo mật không còn tốn kém và việc kiểm toán không còn phức tạp nữa. (Dự án DeepAudit của lintsinghua, phát triển bằng Python).
 
 ---
-👉 *Xem toàn bộ 9197 kho mã nguồn đầy đủ tại: [https://phonggamuda.github.io/radar/](https://phonggamuda.github.io/radar/)*
+👉 *Xem toàn bộ 9299 kho mã nguồn đầy đủ tại: [https://phonggamuda.github.io/radar/](https://phonggamuda.github.io/radar/)*
