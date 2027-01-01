@@ -14,15 +14,15 @@
 ---
 
 ## 📊 THỐNG KÊ KHO DỮ LIỆU TÍCH LŨY
-- **Thời gian cập nhật:** `2026-12-31 03:17:55` (Phát hiện mới: **90** kho | Đang tăng sao: **599** kho).
-- **Tổng số kho mã nguồn tích lũy:** **9828 kho**.
+- **Thời gian cập nhật:** `2027-01-01 03:26:54` (Phát hiện mới: **105** kho | Đang tăng sao: **606** kho).
+- **Tổng số kho mã nguồn tích lũy:** **9933 kho**.
 
 | Hệ Sinh Thái AI | Độ Ưu Tiên | Số Lượng Repo | Ghi Chú |
 | :--- | :---: | :---: | :--- |
-| 🟢 **OpenAI / ChatGPT** | #1 | **805** | Game ChatGPT, Prompt Engineering, Plugin |
-| 🔵 **Google Gemini** | #2 | **2325** | Gemini Pro, Multimodal, SDK |
+| 🟢 **OpenAI / ChatGPT** | #1 | **812** | Game ChatGPT, Prompt Engineering, Plugin |
+| 🔵 **Google Gemini** | #2 | **2345** | Gemini Pro, Multimodal, SDK |
 | 🟠 **Anthropic Claude** | #3 | **293** | Claude Sonnet, Artifacts, MCP |
-| 🟣 **AI Khác & Tiện ích** | #4 / #5 | **6405** | Three.js 3D, Game HTML5, Sinh mã |
+| 🟣 **AI Khác & Tiện ích** | #4 / #5 | **6483** | Three.js 3D, Game HTML5, Sinh mã |
 
 ---
 
@@ -39,11 +39,11 @@
 ---
 
 ## 🔥 ĐIỂM TIN 5 KHO MỚI QUÉT GẦN NHẤT
-1. **[nexu-io/opengame](https://github.com/nexu-io/opengame)** (🟣 AI Khác | ⭐ 8.2k): OpenGame — Siêu đại lý trò chơi đầu tiên. Biến tác nhân mã hóa cục bộ của bạn thành một studio trò chơi AI Unreal Engine / Unity & full-stack mã nguồn mở. (Dự án opengame của nexu-io, phát triển bằng TypeScript).
-2. **[img2threejs/img2threejs](https://github.com/img2threejs/img2threejs)** (🟣 AI Khác | ⭐ 24.3k): Xây dựng lại đối tượng trong hình ảnh tham chiếu dưới dạng mô hình Three.js chỉ có mã, quy trình, kiểm soát chất lượng, sẵn sàng cho hoạt ảnh. Chuyển đổi hình ảnh thành 3D hiệu quả bằng mã thông báo. (Dự án img2threejs của img2threejs, phát triển bằng Python).
+1. **[meshy-dev/ThreeRT](https://github.com/meshy-dev/ThreeRT)** (🟣 AI Khác | ⭐ 1.2k): Ba.js được dò tia phần cứng: công cụ theo dõi đường dẫn thời gian thực đằng sau API kiểu ba.js. Rust + wgpu engine, cảnh TypeScript và các gói trò chơi. (Dự án ThreeRT của meshy-dev, phát triển bằng Rust).
+2. **[Eray114514/Deep-Space](https://github.com/Eray114514/Deep-Space)** (🟣 AI Khác | ⭐ 211): Một vũ trụ thủ tục trong trình duyệt của bạn - Bay liền mạch đến bề mặt của bất kỳ hành tinh nào trong hệ thống 1.024 sao. Dựa trên Three.js, không cần màn hình tải. (Dự án Deep Space của Eray114514, phát triển bằng JavaScript).
 3. **[f/prompts.chat](https://github.com/f/prompts.chat)** (🟢 OpenAI | ⭐ 181.9k): f.k.a. Lời nhắc ChatGPT tuyệt vời. Chia sẻ, khám phá và thu thập lời nhắc từ cộng đồng. Nguồn mở và miễn phí — tự lưu trữ cho tổ chức của bạn với sự riêng tư hoàn toàn. (Dự án prompts.chat của f, phát triển bằng HTML).
-4. **[duriantaco/skylos](https://github.com/duriantaco/skylos)** (🟣 AI Khác | ⭐ 1.1k): Dự án 'skylos' (bởi duriantaco) tập trung vào hỗ trợ lập trình và sinh mã nguồn tự động trên nền tảng AI Khác, viết bằng Python. Nội dung gốc: Open source local-first PR scanner that finds dead code, security bugs, secrets, quality regressions, and AI-code mistakes before merge. For first timers refer to https://duriantac
-5. **[paipiange2/easygame](https://github.com/paipiange2/easygame)** (🟣 AI Khác | ⭐ 534): Dự án 'easygame' (bởi paipiange2) tập trung vào trò chơi giải trí/giáo dục tương tác trên nền tảng AI Khác, viết bằng JavaScript. Nội dung gốc: 拍片哥EasyGame（原 ai-minigame-publisher）— AI 小游戏多平台一键发布与小白可视化工作台（400+ OpenGame 模板、扫码/填 Key 登录、可选 AI 二创、17 平台一键上架）| Visual studio & one-click publisher for 17 platforms
+4. **[AIprice-club/aiprice](https://github.com/AIprice-club/aiprice)** (🟢 OpenAI | ⭐ 141): AI Price Network aiprice.club: So sánh giá mạng thẻ và so sánh giá AI. Nó chứa gần 2.000 cửa hàng mạng thẻ và gần 50.000 báo giá, khiến nó trở thành trang so sánh giá của Trung Quốc với số lượng mạng thẻ lớn nhất; nó cập nhật giá thấp nhất và hàng tồn kho của ChatGPT Plus, Claude Pro/Max, Gemini, Grok và Cursor mỗi giờ, đồng thời đánh dấu số thành phẩm, đại lý sạc, chỗ đỗ xe và bảo hành; so sánh giá đăng ký AI chính thức tại hơn 200 quốc gia và khu vực cũng như giá của hơn 4.000 trạm trung chuyển API. Nó chỉ so sánh giá chứ không bán hàng và dữ liệu được cập nhật hàng ngày. (Dự án aiprice của AIprice-club, phát triển bằng Python).
+5. **[freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)** (🟢 OpenAI | ⭐ 37.1k): Nhắc dưới dạng Mã | Thư viện trường hợp và từ nhắc GPT Image 2 / 2.5, hơn 530 trường hợp, hơn 20 bộ mẫu cấp công nghiệp và Kỹ năng có thể tái sử dụng, khu vực so sánh từ nhắc 2.5 mới, với các từ nhắc và bản ghi tạo hoàn chỉnh, được cập nhật liên tục. (Dự án awesome gpt image 2 của freestylefly, phát triển bằng JavaScript).
 
 ---
-👉 *Xem toàn bộ 9828 kho mã nguồn đầy đủ tại: [https://phonggamuda.github.io/radar/](https://phonggamuda.github.io/radar/)*
+👉 *Xem toàn bộ 9933 kho mã nguồn đầy đủ tại: [https://phonggamuda.github.io/radar/](https://phonggamuda.github.io/radar/)*
