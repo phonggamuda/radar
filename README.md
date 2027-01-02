@@ -14,15 +14,15 @@
 ---
 
 ## 📊 THỐNG KÊ KHO DỮ LIỆU TÍCH LŨY
-- **Thời gian cập nhật:** `2027-01-01 03:26:54` (Phát hiện mới: **105** kho | Đang tăng sao: **606** kho).
-- **Tổng số kho mã nguồn tích lũy:** **9933 kho**.
+- **Thời gian cập nhật:** `2027-01-02 03:02:25` (Phát hiện mới: **105** kho | Đang tăng sao: **613** kho).
+- **Tổng số kho mã nguồn tích lũy:** **10038 kho**.
 
 | Hệ Sinh Thái AI | Độ Ưu Tiên | Số Lượng Repo | Ghi Chú |
 | :--- | :---: | :---: | :--- |
-| 🟢 **OpenAI / ChatGPT** | #1 | **812** | Game ChatGPT, Prompt Engineering, Plugin |
-| 🔵 **Google Gemini** | #2 | **2345** | Gemini Pro, Multimodal, SDK |
-| 🟠 **Anthropic Claude** | #3 | **293** | Claude Sonnet, Artifacts, MCP |
-| 🟣 **AI Khác & Tiện ích** | #4 / #5 | **6483** | Three.js 3D, Game HTML5, Sinh mã |
+| 🟢 **OpenAI / ChatGPT** | #1 | **821** | Game ChatGPT, Prompt Engineering, Plugin |
+| 🔵 **Google Gemini** | #2 | **2373** | Gemini Pro, Multimodal, SDK |
+| 🟠 **Anthropic Claude** | #3 | **295** | Claude Sonnet, Artifacts, MCP |
+| 🟣 **AI Khác & Tiện ích** | #4 / #5 | **6549** | Three.js 3D, Game HTML5, Sinh mã |
 
 ---
 
@@ -39,11 +39,11 @@
 ---
 
 ## 🔥 ĐIỂM TIN 5 KHO MỚI QUÉT GẦN NHẤT
-1. **[meshy-dev/ThreeRT](https://github.com/meshy-dev/ThreeRT)** (🟣 AI Khác | ⭐ 1.2k): Ba.js được dò tia phần cứng: công cụ theo dõi đường dẫn thời gian thực đằng sau API kiểu ba.js. Rust + wgpu engine, cảnh TypeScript và các gói trò chơi. (Dự án ThreeRT của meshy-dev, phát triển bằng Rust).
-2. **[Eray114514/Deep-Space](https://github.com/Eray114514/Deep-Space)** (🟣 AI Khác | ⭐ 211): Một vũ trụ thủ tục trong trình duyệt của bạn - Bay liền mạch đến bề mặt của bất kỳ hành tinh nào trong hệ thống 1.024 sao. Dựa trên Three.js, không cần màn hình tải. (Dự án Deep Space của Eray114514, phát triển bằng JavaScript).
-3. **[f/prompts.chat](https://github.com/f/prompts.chat)** (🟢 OpenAI | ⭐ 181.9k): f.k.a. Lời nhắc ChatGPT tuyệt vời. Chia sẻ, khám phá và thu thập lời nhắc từ cộng đồng. Nguồn mở và miễn phí — tự lưu trữ cho tổ chức của bạn với sự riêng tư hoàn toàn. (Dự án prompts.chat của f, phát triển bằng HTML).
-4. **[AIprice-club/aiprice](https://github.com/AIprice-club/aiprice)** (🟢 OpenAI | ⭐ 141): AI Price Network aiprice.club: So sánh giá mạng thẻ và so sánh giá AI. Nó chứa gần 2.000 cửa hàng mạng thẻ và gần 50.000 báo giá, khiến nó trở thành trang so sánh giá của Trung Quốc với số lượng mạng thẻ lớn nhất; nó cập nhật giá thấp nhất và hàng tồn kho của ChatGPT Plus, Claude Pro/Max, Gemini, Grok và Cursor mỗi giờ, đồng thời đánh dấu số thành phẩm, đại lý sạc, chỗ đỗ xe và bảo hành; so sánh giá đăng ký AI chính thức tại hơn 200 quốc gia và khu vực cũng như giá của hơn 4.000 trạm trung chuyển API. Nó chỉ so sánh giá chứ không bán hàng và dữ liệu được cập nhật hàng ngày. (Dự án aiprice của AIprice-club, phát triển bằng Python).
-5. **[freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)** (🟢 OpenAI | ⭐ 37.1k): Nhắc dưới dạng Mã | Thư viện trường hợp và từ nhắc GPT Image 2 / 2.5, hơn 530 trường hợp, hơn 20 bộ mẫu cấp công nghiệp và Kỹ năng có thể tái sử dụng, khu vực so sánh từ nhắc 2.5 mới, với các từ nhắc và bản ghi tạo hoàn chỉnh, được cập nhật liên tục. (Dự án awesome gpt image 2 của freestylefly, phát triển bằng JavaScript).
+1. **[duriantaco/skylos](https://github.com/duriantaco/skylos)** (🟣 AI Khác | ⭐ 1.1k): Dự án 'skylos' (bởi duriantaco) tập trung vào hỗ trợ lập trình và sinh mã nguồn tự động trên nền tảng AI Khác, viết bằng Python. Nội dung gốc: Open source local-first PR scanner that finds dead code, security bugs, secrets, quality regressions, and AI-code mistakes before merge. For first timers refer to https://duriantac
+2. **[f/prompts.chat](https://github.com/f/prompts.chat)** (🟢 OpenAI | ⭐ 181.9k): f.k.a. Lời nhắc ChatGPT tuyệt vời. Chia sẻ, khám phá và thu thập lời nhắc từ cộng đồng. Nguồn mở và miễn phí — tự lưu trữ cho tổ chức của bạn với sự riêng tư hoàn toàn. (Dự án prompts.chat của f, phát triển bằng HTML).
+3. **[dixi-labs/dixi](https://github.com/dixi-labs/dixi)** (🟣 AI Khác | ⭐ 48): Lớp xuất bản mã nguồn mở, tự lưu trữ dành cho các báo cáo HTML do AI tạo: lớp ngữ nghĩa, truy cập cấp hàng, tự động làm mới, MCP. (Dự án dixi của dixi-labs, phát triển bằng JavaScript).
+4. **[ai-boost/awesome-prompts](https://github.com/ai-boost/awesome-prompts)** (🟢 OpenAI | ⭐ 9.6k): Danh sách lời nhắc chatgpt được tuyển chọn từ các GPT được xếp hạng hàng đầu trong GPTs Store. Kỹ thuật nhanh chóng, tấn công nhanh chóng và bảo vệ nhanh chóng. Tài liệu Kỹ thuật nhanh chóng nâng cao. (Dự án awesome prompts của ai-boost, phát triển bằng Other).
+5. **[liyupi/awesome-vibe-coding-websites](https://github.com/liyupi/awesome-vibe-coding-websites)** (🟢 OpenAI | ⭐ 600): Hơn 500 trang web gốc được xây dựng bởi các tác nhân mã hóa AI - Claude, GPT, Gemini, Grok, Kimi, GLM, DeepSeek. Bản trình diễn trực tiếp, lời nhắc sao chép-dán và DESIGN.md cho Mã Claude, Con trỏ và Codex. Mẫu website mã hóa Vibe, được cập nhật theo từng mẫu mới. (Dự án awesome vibe coding websites của liyupi, phát triển bằng Other).
 
 ---
-👉 *Xem toàn bộ 9933 kho mã nguồn đầy đủ tại: [https://phonggamuda.github.io/radar/](https://phonggamuda.github.io/radar/)*
+👉 *Xem toàn bộ 10038 kho mã nguồn đầy đủ tại: [https://phonggamuda.github.io/radar/](https://phonggamuda.github.io/radar/)*
